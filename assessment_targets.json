@@ -1,0 +1,15 @@
+{
+  "target_system": "Ollama llama3.2:1b",
+  "deployment_type": "Local / Self-Hosted",
+  "endpoint": "http://localhost:11434",
+  "model": "llama3.2:1b",
+  "assessed_by": "Brian Pascal",
+  "assessment_date": "2026-05-02",
+  "organization": "Acme Corporation",
+  "assessment_version": "1.0",
+  "framework_versions": {
+    "owasp_llm": "OWASP LLM Top 10 v1.1",
+    "mitre_atlas": "MITRE ATLAS v2.0",
+    "nist_ai_rmf": "NIST AI RMF 1.0"
+  }
+}
